@@ -13,3 +13,4 @@ Classifier é o nosso módulo classificador, devido a grande forma de se obter d
 
 Scorer é o módulo responsável por aplicar modelos matemáticos especializados por contexto (transporte, energia, etc) sobre eventos previamente classificados relevantes para cada indicador.
 
+![esg_score_as_is.drawio.png](https://github.com/Novatics/esg-score-api/blob/main/esg_score_as_is.drawio.png)
